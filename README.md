@@ -61,9 +61,39 @@ The GetUsPPE platform:
 
 ### Acknowledgements
 
-This work represents the culmination of efforts by over 200 volunteers who contributed to data collection and developed the GetUsPPE database. Special thanks to the following individuals from [GetUsPPE](https://getusppe.org/) and [FindTheMasks](https://findthemasks.com/):
+This work is the culmination of over 200 individuals who contributed to data collection and developed the GetUsPPE database.
 
-Matthew Rubashkin, Kelsey Coolahan, Taylor Purzycki, Charlotte Lee, Daniel Lurie, Benjamin Batorsky, Alexander Chen, Joanna Calderón, Shuhan He, Stephanie Zeller, Sunny Mui, Ryan Cranfill, Jonathan Rubashkin, Lisa Watts, Cody Reinold, Cle Diggins, Lisa Nash, Lukas Bergstrom, Alecio Madrid, Rachel Popkin, Catherine Chang, Albert Wong, Linda Yang, Adam L Beckman, Keyon Vafa, Suhas Gondi, Galen Hu, Melissa Song, Megan Ranney, and Shikha Gupta.
+Here is a shortlist of these individuals from across [GetUsPPE](https://getusppe.org/) and [Findthemasks](https://findthemasks.com/) who made this study possible!
+- Matthew Rubashkin
+- Kelsey Coolahan
+- Taylor Purzycki
+- Charlotte Lee
+- Daniel Lurie
+- Benjamin Batorsky
+- Alexander Chen
+- Joanna Calderón
+- Shuhan He
+- Stephanie Zeller
+- Sunny Mui
+- Ryan Cranfill
+- Jonathan Rubashkin
+- Lisa Watts
+- Cody Reinold
+- Cle Diggins
+- Lisa Nash
+- Lukas Bergstrom
+- Alecio Madrid
+- Rachel Popkin
+- Catherine Chang
+- Albert Wong
+- Linda Yang
+- Adam L Beckman
+- Keyon Vafa
+- Suhas Gondi
+- Galen Hu
+- Melissa Song
+- Megan Ranney
+- Shikha Gupta
 
 ### How to Cite
 
